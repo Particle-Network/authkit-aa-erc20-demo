@@ -1,0 +1,23 @@
+// Custom scrollbar styles
+export function initScrollbarStyles() {
+  if (typeof document !== "undefined") {
+    const style = document.createElement("style");
+    style.textContent = `
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 8px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #1f2937;
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #4b5563;
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #6b7280;
+    }
+  `;
+    document.head.appendChild(style);
+  }
+}
